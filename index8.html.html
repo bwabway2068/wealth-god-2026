@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>降叁｜2027 丁未羊年開運色指南 — 身強身弱完全相反的五行調頻術</title>
+    <meta name="description" content="2027 丁未羊年要穿什麼顏色才開運？別再只看生肖亂穿！降叁帶你看懂木火通明、火土偏燥的年度氣場，透過五隻立體小羊一次掌握身強與身弱的專屬開運色與美善祥轉運心法。">
+
+    <!-- Google Fonts：思源宋體與思源黑體 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind 自訂 2027 丁未羊年「溫潤典雅 × 鎏金紫氣」配色系統 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Noto Serif TC"', 'serif'],
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        ivory: {
+                            DEFAULT: '#FBF8F3',
+                            deep: '#F3ECE1',
+                            card: '#FFFFFF',
+                        },
+                        ink: {
+                            DEFAULT: '#241F1C',
+                            muted: '#5F564F',
+                        },
+                        plum: {
+                            DEFAULT: '#6B3FA0',
+                            dark: '#4D297A',
+                            soft: '#F3ECFA',
+                        },
+                        amberGold: {
+                            DEFAULT: '#C48F36',
+                            light: '#E6BD6A',
+                            soft: '#FBF3E2',
+                        },
+                        indigoCalm: {
+                            DEFAULT: '#2A558C',
+                            soft: '#EAF1FA',
+                        },
+                        cinnabar: {
+                            DEFAULT: '#B53D32',
+                            dark: '#8C2920',
+                            soft: '#FAECEA',
+                        },
+                        line: {
+                            DEFAULT: '#06C755',
+                            dark: '#05A647',
+                        }
+                    },
+                    boxShadow: {
+                        soft: '0 12px 32px -12px rgba(56, 38, 22, 0.12)',
+                        'soft-lg': '0 22px 48px -16px rgba(56, 38, 22, 0.18)',
+                        'sheep': '0 18px 34px -14px rgba(77, 41, 122, 0.22)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* 防水平捲動與溫潤背景漸層 */
+        html, body {
+            overflow-x: hidden;
+            background-color: #FBF8F3;
+            color: #241F1C;
+        }
+        .ambient-bg {
+            background-image:
+                radial-gradient(circle at 12% 10%, rgba(196, 143, 54, 0.10) 0%, transparent 42%),
+                radial-gradient(circle at 88% 18%, rgba(107, 63, 160, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 50% 78%, rgba(42, 85, 140, 0.07) 0%, transparent 46%);
+        }
+
+        /* 立體小羊微浮動與跳躍動畫 */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+        @keyframes hopJoy {
+            0%, 100% { transform: translateY(0px) rotate(-1deg); }
+            50% { transform: translateY(-9px) rotate(2deg); }
+        }
+        @keyframes swayGentle {
+            0%, 100% { transform: rotate(-1.5deg) translateY(0px); }
+            50% { transform: rotate(1.5deg) translateY(-5px); }
+        }
+        .sheep-float { animation: floatSlow 3.8s ease-in-out infinite; }
+        .sheep-hop { animation: hopJoy 3.1s ease-in-out infinite; }
+        .sheep-sway { animation: swayGentle 4.2s ease-in-out infinite; }
+
+        /* 3D 卡片懸浮光澤互動 */
+        .sheep-card {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+        .sheep-card:hover {
+            transform: translateY(-6px);
+        }
+
+        /* 五大主色金屬質感光澤 */
+        .swatch-metal {
+            background: linear-gradient(135deg, #F3F4F6 0%, #D1D5DB 35%, #FFFFFF 55%, #9CA3AF 100%);
+        }
+        .swatch-gold {
+            background: linear-gradient(135deg, #FDE68A 0%, #D99B26 55%, #B47412 100%);
+        }
+
+        @keyframes fadeSlide {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-slide {
+            animation: fadeSlide 0.4s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased ambient-bg selection:bg-plum/20 selection:text-plum-dark">
+
+    <!-- =========================================================
+         頂部導覽列（左上角「降叁」品牌標誌＋章節導覽＋LINE@）
+    ========================================================== -->
+    <header class="sticky top-0 z-40 bg-ivory/90 backdrop-blur-md border-b border-amberGold/25">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+            <!-- 左上品牌：降叁印記與標題 -->
+            <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cinnabar to-plum-dark text-ivory flex items-center justify-center font-serif font-black text-sm tracking-tighter shadow-sm border border-amberGold/45 group-hover:scale-105 transition-transform">
+                    降叁
+                </div>
+                <div class="leading-tight">
+                    <div class="font-serif font-bold text-base sm:text-lg text-ink tracking-wide">
+                        降叁 <span class="text-amberGold/70 font-normal mx-0.5">|</span> 2027 丁未羊年開運色
+                    </div>
+                    <div class="text-[11px] text-ink-muted hidden sm:block tracking-wider">八字五行平衡調頻・身強身弱穿搭指南</div>
+                </div>
+            </a>
+
+            <!-- 桌面導覽列 -->
+            <nav class="hidden lg:flex items-center gap-1 text-sm font-medium text-ink-muted">
+                <a href="#tone-2027" class="px-3 py-2 rounded-xl hover:bg-ivory-deep hover:text-plum transition-colors">2027 主色</a>
+                <a href="#strong-weak" class="px-3 py-2 rounded-xl hover:bg-ivory-deep hover:text-plum transition-colors">身強與身弱</a>
+                <a href="#check-strength" class="px-3 py-2 rounded-xl hover:bg-ivory-deep hover:text-plum transition-colors">查身強身弱</a>
+                <a href="#five-sheep" class="px-3 py-2 rounded-xl bg-plum-soft text-plum-dark font-semibold hover:bg-plum hover:text-white transition-colors">五行立體小羊</a>
+                <a href="#quick-table" class="px-3 py-2 rounded-xl hover:bg-ivory-deep hover:text-plum transition-colors">開運速查表</a>
+                <a href="#three-words" class="px-3 py-2 rounded-xl hover:bg-ivory-deep hover:text-plum transition-colors">美・善・祥</a>
+            </nav>
+
+            <!-- 右側 LINE@ 與手機選單按鈕 -->
+            <div class="flex items-center gap-2">
+                <a href="https://line.me/ti/p/~@995zkady#~" target="_blank" rel="noopener noreferrer"
+                    class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-line text-white text-xs font-semibold hover:bg-line-dark transition-colors shadow-sm">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 5.82 2 10.53c0 2.94 1.75 5.53 4.44 7.05-.19.72-.7 2.59-.8 2.98-.13.5.18.49.38.36.16-.1 2.49-1.69 3.5-2.38.79.11 1.62.17 2.48.17 5.52 0 10-3.82 10-8.53S17.52 2 12 2z"/>
+                    </svg>
+                    <span>羊年科儀報名中</span>
+                </a>
+                <button onclick="toggleMobileMenu()" type="button" aria-label="展開選單"
+                    class="lg:hidden p-2.5 rounded-xl bg-white border border-amberGold/30 text-ink hover:bg-ivory-deep transition-colors">
+                    <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- 手機版展開選單 -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-amberGold/25 px-4 pt-3 pb-5 shadow-soft">
+            <div class="grid grid-cols-2 gap-2 mb-3 text-sm font-medium">
+                <a href="#tone-2027" onclick="toggleMobileMenu()" class="p-3 rounded-xl bg-ivory text-ink hover:text-plum">2027 主旋律</a>
+                <a href="#strong-weak" onclick="toggleMobileMenu()" class="p-3 rounded-xl bg-ivory text-ink hover:text-plum">身強 vs 身弱</a>
+                <a href="#check-strength" onclick="toggleMobileMenu()" class="p-3 rounded-xl bg-amberGold-soft text-amberGold font-semibold">教你查身強身弱</a>
+                <a href="#five-sheep" onclick="toggleMobileMenu()" class="p-3 rounded-xl bg-plum-soft text-plum-dark font-semibold">五行立體小羊</a>
+                <a href="#quick-table" onclick="toggleMobileMenu()" class="p-3 rounded-xl bg-ivory text-ink hover:text-plum">開運速查表</a>
+                <a href="#three-words" onclick="toggleMobileMenu()" class="p-3 rounded-xl bg-ivory text-ink hover:text-plum">美・善・祥心法</a>
+            </div>
+            <a href="https://line.me/ti/p/~@995zkady#~" target="_blank" rel="noopener noreferrer"
+                class="w-full py-3 px-4 rounded-xl bg-line text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-sm">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 5.82 2 10.53c0 2.94 1.75 5.53 4.44 7.05-.19.72-.7 2.59-.8 2.98-.13.5.18.49.38.36.16-.1 2.49-1.69 3.5-2.38.79.11 1.62.17 2.48.17 5.52 0 10-3.82 10-8.53S17.52 2 12 2z"/>
+                </svg>
+                <span>羊年科儀報名中・加入降叁 LINE@</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         主視覺區（Hero）：黃金 3 秒鉤子 + 2027 五大調頻主色
+    ========================================================== -->
+    <section id="top" class="pt-12 pb-16 sm:pt-20 sm:pb-24 relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-amberGold/40 shadow-sm text-xs sm:text-sm font-semibold text-plum-dark mb-6">
+                <span class="w-2 h-2 rounded-full bg-cinnabar animate-pulse"></span>
+                <span>2027 丁未羊年・五行平衡穿搭調頻大全</span>
+            </div>
+
+            <h1 class="font-serif font-black text-3xl sm:text-5xl lg:text-[3.3rem] text-ink leading-tight sm:leading-[1.22] mb-6 tracking-tight">
+                2027 丁未羊年穿什麼顏色才開運？<br class="hidden sm:inline">
+                <span class="text-cinnabar relative inline-block mt-1">
+                    別再傻傻只看生肖亂穿了！
+                    <span class="absolute left-0 bottom-0.5 w-full h-2.5 bg-amberGold/25 -z-10 rounded-full"></span>
+                </span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-ink-muted leading-relaxed mb-8">
+                外面很多文章只教你「穿生你的顏色」，講白了，那套說法<strong class="text-ink">只對了一半</strong>。八字講究的是<strong class="text-plum-dark">「平衡」</strong>——<strong class="text-cinnabar">身強跟身弱，開運色根本完全相反！</strong>
+            </p>
+
+            <!-- 主要按鈕 -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-12">
+                <a href="#five-sheep" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-plum-dark to-plum text-white font-semibold text-base hover:opacity-95 transition-all shadow-soft flex items-center justify-center gap-2">
+                    <span>看五隻立體小羊教你選色</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </a>
+                <a href="#quick-table" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-white border border-amberGold/50 text-ink font-semibold text-base hover:bg-amberGold-soft transition-all shadow-sm">
+                    直接查生肖開運色表
+                </a>
+            </div>
+
+            <!-- 2027 丁未年運主旋律：五大調頻主色色票條 -->
+            <div id="tone-2027" class="bg-white/95 rounded-3xl p-6 sm:p-8 border border-amberGold/35 shadow-soft text-left">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-5 border-b border-amberGold/20">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest text-amberGold uppercase">2027 DING-WEI YEAR PALETTE</span>
+                        <h2 class="font-serif font-bold text-xl sm:text-2xl text-ink mt-1">定調 2027 年運主旋律：木火通明、火土偏燥</h2>
+                    </div>
+                    <p class="text-xs sm:text-sm text-ink-muted max-w-md leading-relaxed">
+                        丁火透干、未土藏燥，2027 年整體節奏偏快且能量旺盛，最適合用來調頻平衡的<strong class="text-ink">五大年度主色</strong>如下：
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 sm:gap-4">
+                    <div class="p-3.5 rounded-2xl bg-ivory border border-amberGold/25 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl swatch-gold shadow-inner mb-2.5 border border-white/60"></div>
+                        <div class="font-serif font-bold text-base text-ink">黃色</div>
+                        <div class="text-[11px] text-ink-muted mt-0.5">穩土降燥・生金聚財</div>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-ivory border border-indigoCalm/20 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-400 via-blue-600 to-indigo-900 shadow-inner mb-2.5 border border-white/60"></div>
+                        <div class="font-serif font-bold text-base text-ink">藍色</div>
+                        <div class="text-[11px] text-ink-muted mt-0.5">潤澤降溫・疏通木氣</div>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-ivory border border-plum/25 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-300 via-purple-600 to-purple-900 shadow-inner mb-2.5 border border-white/60"></div>
+                        <div class="font-serif font-bold text-base text-ink">紫色</div>
+                        <div class="text-[11px] text-ink-muted mt-0.5">丁火貴氣・生土助火</div>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-ivory border border-stone-300/60 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-white via-stone-50 to-stone-200 shadow-inner mb-2.5 border border-stone-200"></div>
+                        <div class="font-serif font-bold text-base text-ink">白色</div>
+                        <div class="text-[11px] text-ink-muted mt-0.5">清透收斂・生水洩土</div>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1 p-3.5 rounded-2xl bg-ivory border border-stone-300/60 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl swatch-metal shadow-inner mb-2.5 border border-white"></div>
+                        <div class="font-serif font-bold text-base text-ink">金屬色</div>
+                        <div class="text-[11px] text-ink-muted mt-0.5">俐落變現・化火成財</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         第二章：核心破迷 — 身弱補底氣 vs 身強要疏通 + 午未六合彩蛋
+    ========================================================== -->
+    <section id="strong-weak" class="py-16 sm:py-24 bg-ivory-deep/65 border-y border-amberGold/20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-cinnabar-soft border border-cinnabar/25 text-cinnabar font-semibold text-xs sm:text-sm tracking-widest mb-3">PART 01｜先懂平衡，再選顏色</span>
+                <h2 class="font-serif font-bold text-2xl sm:text-4xl text-ink mb-4">身弱補血找靠山，身強疏通才變現</h2>
+                <p class="text-ink-muted max-w-2xl mx-auto text-sm sm:text-base">同樣的五行，身弱穿對能遇貴人撐腰；身強穿錯反而越補越燥、衝動踩雷！</p>
+            </div>
+
+            <!-- 雙欄對比卡 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mb-8">
+                <!-- 身弱卡 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-indigoCalm/30 shadow-soft flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-indigoCalm-soft text-indigoCalm font-bold text-xs tracking-wider">身弱｜穿生扶你的顏色 ＝ 補能量</span>
+                            <span class="text-2xl" aria-hidden="true">🛡️</span>
+                        </div>
+                        <h3 class="font-serif font-bold text-2xl text-ink mb-2">身弱怎麼穿：補底氣、找靠山</h3>
+                        <p class="text-sm text-ink-muted leading-relaxed mb-5">
+                            如果你平常<strong class="text-ink">容易覺得累、抗壓性偏低、想法很多但底氣不足</strong>，才需要穿「生你、扶你」的顏色來把氣場墊高，幫自己補血、引來貴人相助：
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-ink-muted">
+                            <li class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0"></span><span><strong class="text-ink">屬金</strong> → 穿<strong class="text-amberGold">黃色</strong>（土生金）</span></li>
+                            <li class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-300 shrink-0 border border-slate-400"></span><span><strong class="text-ink">屬水</strong> → 穿<strong class="text-ink">白色、金屬色</strong>（金生水）</span></li>
+                            <li class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-blue-600 shrink-0"></span><span><strong class="text-ink">屬木</strong> → 穿<strong class="text-indigoCalm">藍色</strong>（水生木）</span></li>
+                            <li class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-purple-600 shrink-0"></span><span><strong class="text-ink">屬火、屬土</strong> → 穿<strong class="text-plum">紫色系</strong>（同氣相助／火生土）</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 身強卡 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-cinnabar/30 shadow-soft flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-cinnabar-soft text-cinnabar font-bold text-xs tracking-wider">身強｜穿洩耗的顏色 ＝ 轉財氣</span>
+                            <span class="text-2xl" aria-hidden="true">💎</span>
+                        </div>
+                        <h3 class="font-serif font-bold text-2xl text-ink mb-2">身強怎麼穿：要疏通、才能變現</h3>
+                        <p class="text-sm text-ink-muted leading-relaxed mb-5">
+                            如果你本身<strong class="text-ink">能量很滿、脾氣比較急、行動力強</strong>，繼續穿生你的顏色只會越補越燥、越容易衝動踩雷！你要穿「洩你、耗你」的顏色，讓才華有出口、把能量轉成財氣：
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-ink-muted">
+                            <li class="flex items-start gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-500 shrink-0 mt-1.5"></span><span><strong class="text-ink">火太旺</strong> → 穿<strong class="text-amberGold">黃色</strong>降溫洩秀，或穿<strong class="text-ink">白色、金屬色</strong>把火轉成財。</span></li>
+                            <li class="flex items-start gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-blue-600 shrink-0 mt-1.5"></span><span><strong class="text-ink">土太旺</strong> → 穿<strong class="text-ink">白色、金屬色</strong>或<strong class="text-indigoCalm">藍色</strong>，把悶住的氣場疏通變現。</span></li>
+                            <li class="flex items-start gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-plum shrink-0 mt-1.5"></span><span><strong class="text-ink">金／水／木太旺</strong> → 透過下方立體小羊圖鑑，一秒看清你的專屬洩耗招財色！</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 丁未年專屬小彩蛋：午未六合 -->
+            <div class="p-5 sm:p-6 rounded-3xl bg-gradient-to-r from-plum-soft via-white to-amberGold-soft border border-amberGold/40 shadow-sm flex flex-col sm:flex-row items-center gap-4 mb-10">
+                <div class="w-14 h-14 rounded-2xl bg-white border border-amberGold/35 shadow-sm flex items-center justify-center text-3xl shrink-0" aria-hidden="true">🐎</div>
+                <div class="text-center sm:text-left">
+                    <div class="inline-block px-2.5 py-0.5 rounded-md bg-plum text-white text-[11px] font-bold tracking-wider mb-1">2027 丁未年・貴人開運彩蛋</div>
+                    <h3 class="font-serif font-bold text-lg text-ink">午未六合！想拉人緣與貴人運，可搭一點「馬」元素飾品</h3>
+                    <p class="text-xs sm:text-sm text-ink-muted mt-0.5">不論身強身弱，2027 羊年與馬形成「午未六合」，在胸針、吊飾、皮件或絲巾上點綴精緻的「馬」圖騰，能幫你溫潤合氣、吸引好人緣與關鍵貴人。</p>
+                </div>
+            </div>
+
+            <!-- =========================================================
+                 手把手教學：怎麼查自己是身強還是身弱？
+            ========================================================== -->
+            <div id="check-strength" class="scroll-mt-24 bg-white rounded-[2rem] p-6 sm:p-8 border-2 border-plum/25 shadow-soft mb-10">
+                <div class="text-center mb-7">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-plum-soft border border-plum/25 text-plum-dark font-semibold text-xs tracking-widest mb-2.5">自己就能看懂・免費教學</span>
+                    <h3 class="font-serif font-bold text-2xl sm:text-3xl text-ink mb-2">手把手教你查：自己到底是身強還是身弱？</h3>
+                    <p class="text-xs sm:text-sm text-ink-muted max-w-2xl mx-auto leading-relaxed">
+                        不用背複雜術語！只要打開任一免費「八字排盤」網站，照下面 <strong class="text-ink">3 個步驟</strong> 看過去，就能初步看懂自己的八字強弱方向。
+                    </p>
+                </div>
+
+                <!-- 三步驟白話圖解 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- 步驟 1 -->
+                    <div class="p-5 rounded-2xl bg-ivory border border-amberGold/30 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2.5 mb-3">
+                                <span class="w-7 h-7 rounded-xl bg-plum-dark text-white font-serif font-bold text-xs flex items-center justify-center shrink-0">01</span>
+                                <h4 class="font-serif font-bold text-base text-ink">找「日主」（出生日天干）</h4>
+                            </div>
+                            <p class="text-xs text-ink-muted leading-relaxed mb-3">
+                                在八字排盤輸入國曆出生年月日時，找到<strong class="text-ink">「日柱」上面那個字</strong>（稱日主／日元），對照你的本命五行：
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-5 gap-1 text-center text-[11px]">
+                            <div class="p-1.5 rounded-lg bg-white border border-amberGold/25"><div class="font-bold text-emerald-700">甲乙</div><div class="text-ink-muted">屬木</div></div>
+                            <div class="p-1.5 rounded-lg bg-white border border-amberGold/25"><div class="font-bold text-cinnabar">丙丁</div><div class="text-ink-muted">屬火</div></div>
+                            <div class="p-1.5 rounded-lg bg-white border border-amberGold/25"><div class="font-bold text-amberGold">戊己</div><div class="text-ink-muted">屬土</div></div>
+                            <div class="p-1.5 rounded-lg bg-white border border-amberGold/25"><div class="font-bold text-slate-600">庚辛</div><div class="text-ink-muted">屬金</div></div>
+                            <div class="p-1.5 rounded-lg bg-white border border-amberGold/25"><div class="font-bold text-indigoCalm">壬癸</div><div class="text-ink-muted">屬水</div></div>
+                        </div>
+                    </div>
+
+                    <!-- 步驟 2 -->
+                    <div class="p-5 rounded-2xl bg-ivory border border-amberGold/30 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2.5 mb-3">
+                                <span class="w-7 h-7 rounded-xl bg-plum-dark text-white font-serif font-bold text-xs flex items-center justify-center shrink-0">02</span>
+                                <h4 class="font-serif font-bold text-base text-ink">看「月支」（最關鍵！）</h4>
+                            </div>
+                            <p class="text-xs text-ink-muted leading-relaxed mb-3">
+                                看<strong class="text-ink">「月柱」下面那個字（月令）</strong>，它佔了全局近一半力量！如果月支剛好<strong class="text-plum-dark">生你或跟你同五行</strong>，就叫「得令」，底氣直接先加一半分。
+                            </p>
+                        </div>
+                        <div class="p-2.5 rounded-xl bg-white border border-amberGold/25 text-[11px] text-ink-muted leading-relaxed">
+                            <strong class="text-ink">地支五行對照：</strong>寅卯(木)｜巳午(火)｜辰戌丑未(土)｜申酉(金)｜亥子(水)
+                        </div>
+                    </div>
+
+                    <!-- 步驟 3 -->
+                    <div class="p-5 rounded-2xl bg-ivory border border-amberGold/30 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2.5 mb-3">
+                                <span class="w-7 h-7 rounded-xl bg-plum-dark text-white font-serif font-bold text-xs flex items-center justify-center shrink-0">03</span>
+                                <h4 class="font-serif font-bold text-base text-ink">數「生扶同黨」多不多</h4>
+                            </div>
+                            <p class="text-xs text-ink-muted leading-relaxed mb-3">
+                                看看整張八字（除了日主以外的 7 個字），<strong class="text-ink">「生你＋和你同五行」</strong>這組幫手是否佔優勢：
+                            </p>
+                        </div>
+                        <div class="space-y-1.5 text-[11px]">
+                            <div class="px-2.5 py-1.5 rounded-lg bg-cinnabar-soft/80 text-cinnabar font-semibold">💎 得令＋生扶幫手多 ＝ 偏向身強</div>
+                            <div class="px-2.5 py-1.5 rounded-lg bg-indigoCalm-soft/80 text-indigoCalm font-semibold">🛡️ 不得令＋生扶幫手少 ＝ 偏向身弱</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 降叁 LINE@ 導流卡片 1（羊年轉運想知道怎麼更好…） -->
+            <div class="p-6 sm:p-8 rounded-3xl bg-white border-2 border-line/35 shadow-soft flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-line/10 text-line-dark text-xs font-bold mb-2.5">
+                        <span>✦ 降叁・2027 丁未年專屬轉運導航</span>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl sm:text-2xl text-ink mb-2">
+                        看完身強身弱了？還有更多羊年開運秘密等你解鎖！
+                    </h3>
+                    <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+                        <strong class="text-plum-dark">羊年轉運想知道怎麼更好？</strong>除了穿對開運色，想進一步查詢 2027 丁未年是否犯太歲、流年旺財月、貴人方位以及羊年祈福科儀報名資訊嗎？加入降叁官方 LINE@，解鎖更多專屬開運查詢，讓 2027 每一步都走得穩又順！
+                    </p>
+                </div>
+                <a href="https://line.me/ti/p/~@995zkady#~" target="_blank" rel="noopener noreferrer"
+                    class="w-full lg:w-auto shrink-0 px-7 py-4 rounded-2xl bg-line text-white font-bold text-sm sm:text-base hover:bg-line-dark transition-all shadow-soft flex items-center justify-center gap-2 hover:scale-[1.02]">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 5.82 2 10.53c0 2.94 1.75 5.53 4.44 7.05-.19.72-.7 2.59-.8 2.98-.13.5.18.49.38.36.16-.1 2.49-1.69 3.5-2.38.79.11 1.62.17 2.48.17 5.52 0 10-3.82 10-8.53S17.52 2 12 2z"/>
+                    </svg>
+                    <span>加入降叁 LINE@ 解鎖其他開運查詢</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         第三章（核心視覺亮點）：五行立體小羊開運色圖鑑
+         五隻不同顏色、不同姿勢的 3D 公仔質感立體小羊！
+    ========================================================== -->
+    <section id="five-sheep" class="py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-plum-soft border border-plum/25 text-plum-dark font-semibold text-xs sm:text-sm tracking-widest mb-3">PART 02｜五隻立體小羊帶你看懂開運色</span>
+                <h2 class="font-serif font-bold text-2xl sm:text-4xl text-ink mb-4">五行專屬立體小羊・2027 穿搭調頻圖鑑</h2>
+                <p class="text-ink-muted max-w-2xl mx-auto text-sm sm:text-base mb-7">
+                    點擊下方切換按鈕，可即時切換五隻立體小羊的<strong class="text-ink">「身弱補氣」</strong>與<strong class="text-ink">「身強轉財」</strong>穿搭重點！
+                </p>
+
+                <!-- 全域模式切換器（同時預覽 / 只看身弱 / 只看身強） -->
+                <div class="inline-flex p-1.5 rounded-2xl bg-ivory-deep border border-amberGold/30 shadow-inner">
+                    <button type="button" onclick="setSheepViewMode('both')" id="modeBoth"
+                        class="px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-plum-dark text-white shadow-sm">
+                        全部對照
+                    </button>
+                    <button type="button" onclick="setSheepViewMode('weak')" id="modeWeak"
+                        class="px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-ink-muted hover:text-ink">
+                        🛡️ 我是身弱（補氣）
+                    </button>
+                    <button type="button" onclick="setSheepViewMode('strong')" id="modeStrong"
+                        class="px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-ink-muted hover:text-ink">
+                        💎 我是身強（轉財）
+                    </button>
+                </div>
+            </div>
+
+            <!-- 五行立體小羊卡片網格 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+
+                <!-- =================================================
+                     1. 屬金立體小羊（猴、雞）— 暖金黃・端坐抱元寶招財姿
+                ================================================== -->
+                <article class="sheep-card bg-white rounded-[2rem] p-6 border border-amberGold/40 shadow-soft flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-amber-100/70 blur-2xl pointer-events-none"></div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-3 relative z-10">
+                            <span class="px-3 py-1 rounded-full bg-amberGold-soft text-amberGold font-bold text-xs tracking-wider">五行屬金｜猴、雞</span>
+                            <span class="text-xs font-medium text-ink-muted">姿態：端坐抱元寶</span>
+                        </div>
+
+                        <!-- 3D 立體小羊 SVG #1：暖金黃招財坐姿小羊 -->
+                        <div class="h-52 flex items-center justify-center my-2 relative">
+                            <div class="w-44 h-44 rounded-full bg-gradient-to-b from-amber-50 to-amber-100/40 absolute"></div>
+                            <svg class="w-48 h-48 sheep-float relative z-10 drop-shadow-[0_14px_18px_rgba(180,116,18,0.22)]" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="屬金暖金黃色抱元寶坐姿立體小羊">
+                                <defs>
+                                    <radialGradient id="goldWool" cx="35%" cy="30%" r="70%">
+                                        <stop offset="0%" stop-color="#FFF9DB"/>
+                                        <stop offset="55%" stop-color="#F6CE6B"/>
+                                        <stop offset="100%" stop-color="#C98A24"/>
+                                    </radialGradient>
+                                    <radialGradient id="goldFace" cx="40%" cy="32%" r="65%">
+                                        <stop offset="0%" stop-color="#FFF5E6"/>
+                                        <stop offset="70%" stop-color="#F5D7B8"/>
+                                        <stop offset="100%" stop-color="#D9A87E"/>
+                                    </radialGradient>
+                                    <linearGradient id="goldIngot" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#FFF7B8"/>
+                                        <stop offset="45%" stop-color="#F2B830"/>
+                                        <stop offset="100%" stop-color="#A8690D"/>
+                                    </linearGradient>
+                                    <radialGradient id="goldHorn" cx="30%" cy="30%" r="70%">
+                                        <stop offset="0%" stop-color="#FDE68A"/>
+                                        <stop offset="100%" stop-color="#9A6112"/>
+                                    </radialGradient>
+                                </defs>
+                                <!-- 地面立體陰影 -->
+                                <ellipse cx="110" cy="196" rx="56" ry="11" fill="#C98A24" opacity="0.2"/>
+                                <!-- 坐姿圓滾滾身體（立體雲朵毛球） -->
+                                <circle cx="76" cy="140" r="24" fill="url(#goldWool)"/>
+                                <circle cx="144" cy="140" r="24" fill="url(#goldWool)"/>
+                                <circle cx="88" cy="166" r="25" fill="url(#goldWool)"/>
+                                <circle cx="132" cy="166" r="25" fill="url(#goldWool)"/>
+                                <circle cx="110" cy="145" r="38" fill="url(#goldWool)"/>
+                                <!-- 身體高光 -->
+                                <ellipse cx="95" cy="126" rx="14" ry="8" fill="#FFFFFF" opacity="0.4" transform="rotate(-18 95 126)"/>
+                                <!-- 兩隻外八小腳丫（坐姿） -->
+                                <ellipse cx="76" cy="184" rx="15" ry="10" fill="#8C5828" transform="rotate(-15 76 184)"/>
+                                <ellipse cx="144" cy="184" rx="15" ry="10" fill="#8C5828" transform="rotate(15 144 184)"/>
+                                <!-- 捲曲立體羊角 -->
+                                <path d="M74 66 C50 56, 46 88, 66 94 C74 96, 78 86, 72 82" fill="none" stroke="url(#goldHorn)" stroke-width="11" stroke-linecap="round"/>
+                                <path d="M146 66 C170 56, 174 88, 154 94 C146 96, 142 86, 148 82" fill="none" stroke="url(#goldHorn)" stroke-width="11" stroke-linecap="round"/>
+                                <!-- 垂耳 -->
+                                <ellipse cx="64" cy="96" rx="16" ry="9" fill="url(#goldFace)" transform="rotate(-28 64 96)"/>
+                                <ellipse cx="156" cy="96" rx="16" ry="9" fill="url(#goldFace)" transform="rotate(28 156 96)"/>
+                                <!-- 頭部臉龐 -->
+                                <ellipse cx="110" cy="94" rx="37" ry="33" fill="url(#goldFace)"/>
+                                <!-- 頭頂蓬鬆金色瀏海毛球 -->
+                                <circle cx="92" cy="64" r="15" fill="url(#goldWool)"/>
+                                <circle cx="110" cy="58" r="18" fill="url(#goldWool)"/>
+                                <circle cx="128" cy="64" r="15" fill="url(#goldWool)"/>
+                                <ellipse cx="105" cy="52" rx="8" ry="4" fill="#FFFFFF" opacity="0.6"/>
+                                <!-- 靈動大眼與腮紅 -->
+                                <circle cx="95" cy="93" r="5.5" fill="#2D221C"/>
+                                <circle cx="93" cy="91" r="2" fill="#FFFFFF"/>
+                                <circle cx="125" cy="93" r="5.5" fill="#2D221C"/>
+                                <circle cx="123" cy="91" r="2" fill="#FFFFFF"/>
+                                <ellipse cx="84" cy="102" rx="6.5" ry="3.8" fill="#F28B82" opacity="0.55"/>
+                                <ellipse cx="136" cy="102" rx="6.5" ry="3.8" fill="#F28B82" opacity="0.55"/>
+                                <!-- 甜美羊嘴 -->
+                                <path d="M104 103 Q110 109 116 103" fill="none" stroke="#6E4730" stroke-width="2.6" stroke-linecap="round"/>
+                                <!-- 雙手捧著立體金元寶 -->
+                                <path d="M84 148 Q110 135 136 148 L128 164 Q110 171 92 164 Z" fill="url(#goldIngot)" stroke="#FFF5C0" stroke-width="1.5"/>
+                                <ellipse cx="110" cy="144" rx="14" ry="8" fill="url(#goldIngot)"/>
+                                <ellipse cx="106" cy="141" rx="5" ry="2.2" fill="#FFFFFF" opacity="0.7"/>
+                                <!-- 抱住元寶的兩隻小前蹄 -->
+                                <ellipse cx="85" cy="154" rx="10" ry="7.5" fill="#8C5828" transform="rotate(22 85 154)"/>
+                                <ellipse cx="135" cy="154" rx="10" ry="7.5" fill="#8C5828" transform="rotate(-22 135 154)"/>
+                            </svg>
+                        </div>
+
+                        <h3 class="font-serif font-bold text-xl text-ink mb-1">暖金羊・厚土生金聚財</h3>
+                        <p class="text-xs text-ink-muted mb-4">對應生肖：猴、雞（或日主屬金）</p>
+                    </div>
+
+                    <div class="space-y-2.5 text-sm">
+                        <div class="block-weak p-3.5 rounded-2xl bg-amberGold-soft/85 border border-amberGold/30">
+                            <div class="text-[11px] font-bold text-amberGold tracking-wider mb-1">🛡️ 身弱怎麼穿（生扶補氣）</div>
+                            <div class="font-bold text-ink">黃色、大地色</div>
+                            <div class="text-xs text-ink-muted mt-0.5">土生金，幫你補底氣、穩住貴人靠山。</div>
+                        </div>
+                        <div class="block-strong p-3.5 rounded-2xl bg-indigoCalm-soft/85 border border-indigoCalm/25">
+                            <div class="text-[11px] font-bold text-indigoCalm tracking-wider mb-1">💎 身強怎麼穿（洩耗轉財）</div>
+                            <div class="font-bold text-ink">藍色、黑色 ／ 綠色</div>
+                            <div class="text-xs text-ink-muted mt-0.5">水洩秀、木為財，把過盛剛氣轉為靈感與進帳。</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- =================================================
+                     2. 屬水立體小羊（鼠、豬）— 月光銀白・側躺托腮悠閒姿
+                ================================================== -->
+                <article class="sheep-card bg-white rounded-[2rem] p-6 border border-slate-300/80 shadow-soft flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-slate-200/70 blur-2xl pointer-events-none"></div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-3 relative z-10">
+                            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 font-bold text-xs tracking-wider">五行屬水｜鼠、豬</span>
+                            <span class="text-xs font-medium text-ink-muted">姿態：側躺托腮悠閒</span>
+                        </div>
+
+                        <!-- 3D 立體小羊 SVG #2：月光銀白側躺托腮小羊 -->
+                        <div class="h-52 flex items-center justify-center my-2 relative">
+                            <div class="w-44 h-44 rounded-full bg-gradient-to-b from-slate-100 to-sky-50/70 absolute"></div>
+                            <svg class="w-48 h-48 sheep-sway relative z-10 drop-shadow-[0_14px_18px_rgba(71,85,105,0.20)]" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="屬水月光白與金屬色側躺托腮立體小羊">
+                                <defs>
+                                    <radialGradient id="silverWool" cx="35%" cy="25%" r="72%">
+                                        <stop offset="0%" stop-color="#FFFFFF"/>
+                                        <stop offset="60%" stop-color="#E2E8F0"/>
+                                        <stop offset="100%" stop-color="#94A3B8"/>
+                                    </radialGradient>
+                                    <radialGradient id="silverFace" cx="38%" cy="32%" r="68%">
+                                        <stop offset="0%" stop-color="#FFFDF9"/>
+                                        <stop offset="70%" stop-color="#F1E4D8"/>
+                                        <stop offset="100%" stop-color="#CBD5E1"/>
+                                    </radialGradient>
+                                    <linearGradient id="metalHorn" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#FFFFFF"/>
+                                        <stop offset="50%" stop-color="#CBD5E1"/>
+                                        <stop offset="100%" stop-color="#64748B"/>
+                                    </linearGradient>
+                                    <linearGradient id="waterScarf" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#60A5FA"/>
+                                        <stop offset="100%" stop-color="#1D4ED8"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- 地面軟陰影 -->
+                                <ellipse cx="112" cy="186" rx="70" ry="12" fill="#64748B" opacity="0.22"/>
+                                <!-- 側躺圓潤蓬鬆身體 -->
+                                <circle cx="158" cy="148" r="22" fill="url(#silverWool)"/>
+                                <circle cx="132" cy="140" r="30" fill="url(#silverWool)"/>
+                                <circle cx="104" cy="148" r="28" fill="url(#silverWool)"/>
+                                <circle cx="144" cy="162" r="22" fill="url(#silverWool)"/>
+                                <!-- 翹起的小尾巴 -->
+                                <circle cx="179" cy="136" r="11" fill="url(#silverWool)"/>
+                                <!-- 身體光澤 -->
+                                <ellipse cx="128" cy="122" rx="16" ry="7" fill="#FFFFFF" opacity="0.75" transform="rotate(8 128 122)"/>
+                                <!-- 悠閒伸展的後蹄 -->
+                                <ellipse cx="164" cy="176" rx="15" ry="9" fill="#475569" transform="rotate(-10 164 176)"/>
+                                <!-- 水藍絲巾點綴 -->
+                                <path d="M88 122 Q108 136 122 124 L126 140 Q108 150 86 138 Z" fill="url(#waterScarf)"/>
+                                <path d="M116 135 L130 156 L118 160 L108 140 Z" fill="url(#waterScarf)"/>
+                                <!-- 側傾頭部與金屬銀角 -->
+                                <g transform="rotate(-9 78 104)">
+                                    <path d="M52 78 C32 70, 32 98, 49 102" fill="none" stroke="url(#metalHorn)" stroke-width="10" stroke-linecap="round"/>
+                                    <path d="M108 78 C128 70, 128 98, 111 102" fill="none" stroke="url(#metalHorn)" stroke-width="10" stroke-linecap="round"/>
+                                    <ellipse cx="44" cy="108" rx="14" ry="8" fill="url(#silverFace)" transform="rotate(-24 44 108)"/>
+                                    <ellipse cx="116" cy="108" rx="14" ry="8" fill="url(#silverFace)" transform="rotate(24 116 108)"/>
+                                    <ellipse cx="80" cy="105" rx="34" ry="30" fill="url(#silverFace)"/>
+                                    <!-- 蓬鬆銀白頭毛 -->
+                                    <circle cx="65" cy="76" r="14" fill="url(#silverWool)"/>
+                                    <circle cx="81" cy="71" r="16" fill="url(#silverWool)"/>
+                                    <circle cx="97" cy="77" r="13" fill="url(#silverWool)"/>
+                                    <ellipse cx="77" cy="65" rx="7" ry="3.5" fill="#FFFFFF" opacity="0.85"/>
+                                    <!-- 一隻眨眼、一隻笑眼（俏皮靈動） -->
+                                    <circle cx="68" cy="104" r="5" fill="#1E293B"/>
+                                    <circle cx="66" cy="102" r="1.8" fill="#FFFFFF"/>
+                                    <path d="M88 104 Q94 99 100 104" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+                                    <ellipse cx="58" cy="112" rx="6" ry="3.5" fill="#FDA4AF" opacity="0.6"/>
+                                    <ellipse cx="102" cy="112" rx="6" ry="3.5" fill="#FDA4AF" opacity="0.6"/>
+                                    <path d="M75 113 Q80 118 85 113" fill="none" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/>
+                                </g>
+                                <!-- 撐住下巴的小前蹄（托腮動作） -->
+                                <ellipse cx="66" cy="146" rx="11" ry="8" fill="#475569" transform="rotate(-35 66 146)"/>
+                                <ellipse cx="94" cy="172" rx="13" ry="8.5" fill="#475569" transform="rotate(8 94 172)"/>
+                            </svg>
+                        </div>
+
+                        <h3 class="font-serif font-bold text-xl text-ink mb-1">月光羊・金白清透生水</h3>
+                        <p class="text-xs text-ink-muted mb-4">對應生肖：鼠、豬（或日主屬水）</p>
+                    </div>
+
+                    <div class="space-y-2.5 text-sm">
+                        <div class="block-weak p-3.5 rounded-2xl bg-slate-100/90 border border-slate-300/70">
+                            <div class="text-[11px] font-bold text-slate-600 tracking-wider mb-1">🛡️ 身弱怎麼穿（生扶補氣）</div>
+                            <div class="font-bold text-ink">白色、金屬色</div>
+                            <div class="text-xs text-ink-muted mt-0.5">金生水，銀白飾品與白衣讓你思緒清晰、貴人近身。</div>
+                        </div>
+                        <div class="block-strong p-3.5 rounded-2xl bg-plum-soft/85 border border-plum/25">
+                            <div class="text-[11px] font-bold text-plum tracking-wider mb-1">💎 身強怎麼穿（洩耗轉財）</div>
+                            <div class="font-bold text-ink">紫色、紅色 ／ 綠色</div>
+                            <div class="text-xs text-ink-muted mt-0.5">火為財、木洩秀，借 2027 紫氣火運把智慧直接變現。</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- =================================================
+                     3. 屬木立體小羊（虎、兔）— 靜謐黛藍・歡躍起跳奔跑姿
+                ================================================== -->
+                <article class="sheep-card bg-white rounded-[2rem] p-6 border border-indigoCalm/35 shadow-soft flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-sky-100/80 blur-2xl pointer-events-none"></div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-3 relative z-10">
+                            <span class="px-3 py-1 rounded-full bg-indigoCalm-soft text-indigoCalm font-bold text-xs tracking-wider">五行屬木｜虎、兔</span>
+                            <span class="text-xs font-medium text-ink-muted">姿態：輕盈躍起奔跑</span>
+                        </div>
+
+                        <!-- 3D 立體小羊 SVG #3：靜謐黛藍躍起奔跑小羊 -->
+                        <div class="h-52 flex items-center justify-center my-2 relative">
+                            <div class="w-44 h-44 rounded-full bg-gradient-to-b from-sky-50 to-indigo-100/50 absolute"></div>
+                            <svg class="w-48 h-48 sheep-hop relative z-10 drop-shadow-[0_16px_18px_rgba(30,58,138,0.22)]" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="屬木黛藍色躍起奔跑立體小羊">
+                                <defs>
+                                    <radialGradient id="blueWool" cx="32%" cy="28%" r="72%">
+                                        <stop offset="0%" stop-color="#BAE6FD"/>
+                                        <stop offset="52%" stop-color="#3B82F6"/>
+                                        <stop offset="100%" stop-color="#1E3A8A"/>
+                                    </radialGradient>
+                                    <radialGradient id="blueFace" cx="40%" cy="32%" r="65%">
+                                        <stop offset="0%" stop-color="#FFF7ED"/>
+                                        <stop offset="72%" stop-color="#F1D5BC"/>
+                                        <stop offset="100%" stop-color="#C9A386"/>
+                                    </radialGradient>
+                                    <linearGradient id="sproutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#86EFAC"/>
+                                        <stop offset="100%" stop-color="#15803D"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- 躍起遠距地面投影 -->
+                                <ellipse cx="114" cy="198" rx="48" ry="8" fill="#1E3A8A" opacity="0.18"/>
+                                <!-- 整體前傾躍動姿態 -->
+                                <g transform="rotate(-14 110 115)">
+                                    <!-- 往後蹬起的雙後腳 -->
+                                    <ellipse cx="164" cy="158" rx="15" ry="8.5" fill="#1E293B" transform="rotate(28 164 158)"/>
+                                    <ellipse cx="148" cy="170" rx="14" ry="8" fill="#334155" transform="rotate(18 148 170)"/>
+                                    <!-- 躍動圓潤身體 -->
+                                    <circle cx="146" cy="134" r="24" fill="url(#blueWool)"/>
+                                    <circle cx="122" cy="126" r="32" fill="url(#blueWool)"/>
+                                    <circle cx="96" cy="136" r="25" fill="url(#blueWool)"/>
+                                    <circle cx="171" cy="126" r="10" fill="url(#blueWool)"/>
+                                    <!-- 身體亮面高光 -->
+                                    <ellipse cx="120" cy="108" rx="15" ry="6.5" fill="#FFFFFF" opacity="0.45"/>
+                                    <!-- 向前抬起歡躍的前蹄 -->
+                                    <ellipse cx="76" cy="152" rx="14" ry="8" fill="#1E293B" transform="rotate(-32 76 152)"/>
+                                    <ellipse cx="96" cy="162" rx="13" ry="8" fill="#334155" transform="rotate(-18 96 162)"/>
+                                    <!-- 頭上冒出一株生氣勃勃的翠綠嫩芽（木意象） -->
+                                    <path d="M84 56 Q86 42 74 36 Q84 30 91 44" fill="url(#sproutGrad)"/>
+                                    <path d="M88 55 Q92 40 106 38 Q99 50 88 55" fill="url(#sproutGrad)"/>
+                                    <!-- 飛揚的耳朵與小角 -->
+                                    <path d="M62 72 C46 62, 46 86, 62 90" fill="none" stroke="#93C5FD" stroke-width="9" stroke-linecap="round"/>
+                                    <path d="M110 68 C126 58, 128 82, 112 88" fill="none" stroke="#93C5FD" stroke-width="9" stroke-linecap="round"/>
+                                    <ellipse cx="52" cy="96" rx="15" ry="7.5" fill="url(#blueFace)" transform="rotate(-35 52 96)"/>
+                                    <ellipse cx="118" cy="92" rx="15" ry="7.5" fill="url(#blueFace)" transform="rotate(15 118 92)"/>
+                                    <!-- 臉龐 -->
+                                    <ellipse cx="86" cy="96" rx="33" ry="30" fill="url(#blueFace)"/>
+                                    <!-- 藍色捲捲瀏海 -->
+                                    <circle cx="71" cy="68" r="14" fill="url(#blueWool)"/>
+                                    <circle cx="87" cy="63" r="16" fill="url(#blueWool)"/>
+                                    <circle cx="102" cy="69" r="13" fill="url(#blueWool)"/>
+                                    <ellipse cx="84" cy="57" rx="6.5" ry="3" fill="#FFFFFF" opacity="0.6"/>
+                                    <!-- 閃亮期待的眼睛 -->
+                                    <circle cx="74" cy="95" r="5.2" fill="#1E293B"/>
+                                    <circle cx="72" cy="93" r="2" fill="#FFFFFF"/>
+                                    <circle cx="98" cy="93" r="5.2" fill="#1E293B"/>
+                                    <circle cx="96" cy="91" r="2" fill="#FFFFFF"/>
+                                    <ellipse cx="64" cy="103" rx="6" ry="3.4" fill="#FB7185" opacity="0.55"/>
+                                    <ellipse cx="106" cy="101" rx="6" ry="3.4" fill="#FB7185" opacity="0.55"/>
+                                    <path d="M81 104 Q86 110 92 103" fill="none" stroke="#5C4033" stroke-width="2.5" stroke-linecap="round"/>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <h3 class="font-serif font-bold text-xl text-ink mb-1">黛藍羊・水木相生向前衝</h3>
+                        <p class="text-xs text-ink-muted mb-4">對應生肖：虎、兔（或日主屬木）</p>
+                    </div>
+
+                    <div class="space-y-2.5 text-sm">
+                        <div class="block-weak p-3.5 rounded-2xl bg-indigoCalm-soft/85 border border-indigoCalm/25">
+                            <div class="text-[11px] font-bold text-indigoCalm tracking-wider mb-1">🛡️ 身弱怎麼穿（生扶補氣）</div>
+                            <div class="font-bold text-ink">藍色、黑色</div>
+                            <div class="text-xs text-ink-muted mt-0.5">水生木，在火燥之年幫你滋潤補水、穩健成長。</div>
+                        </div>
+                        <div class="block-strong p-3.5 rounded-2xl bg-plum-soft/85 border border-plum/25">
+                            <div class="text-[11px] font-bold text-plum tracking-wider mb-1">💎 身強怎麼穿（洩耗轉財）</div>
+                            <div class="font-bold text-ink">紫色、紅色 ／ 黃色</div>
+                            <div class="text-xs text-ink-muted mt-0.5">火洩秀展才華、土為財，讓木火通明直接化成實質收益。</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- =================================================
+                     4. 屬火立體小羊（蛇、馬）— 紫氣霞光・昂首回眸優雅站姿
+                ================================================== -->
+                <article class="sheep-card bg-white rounded-[2rem] p-6 border border-plum/35 shadow-soft flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-purple-100/80 blur-2xl pointer-events-none"></div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-3 relative z-10">
+                            <span class="px-3 py-1 rounded-full bg-plum-soft text-plum-dark font-bold text-xs tracking-wider">五行屬火｜蛇、馬</span>
+                            <span class="text-xs font-medium text-ink-muted">姿態：昂首優雅站立</span>
+                        </div>
+
+                        <!-- 3D 立體小羊 SVG #4：紫氣霞光優雅站姿小羊 -->
+                        <div class="h-52 flex items-center justify-center my-2 relative">
+                            <div class="w-44 h-44 rounded-full bg-gradient-to-b from-purple-50 to-fuchsia-100/40 absolute"></div>
+                            <svg class="w-48 h-48 sheep-float relative z-10 drop-shadow-[0_14px_18px_rgba(88,28,135,0.22)]" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="屬火紫色昂首優雅站姿立體小羊">
+                                <defs>
+                                    <radialGradient id="purpleWool" cx="34%" cy="28%" r="72%">
+                                        <stop offset="0%" stop-color="#F3E8FF"/>
+                                        <stop offset="50%" stop-color="#A855F7"/>
+                                        <stop offset="100%" stop-color="#581C87"/>
+                                    </radialGradient>
+                                    <radialGradient id="purpleFace" cx="40%" cy="30%" r="68%">
+                                        <stop offset="0%" stop-color="#FFF7F2"/>
+                                        <stop offset="70%" stop-color="#F3D6C6"/>
+                                        <stop offset="100%" stop-color="#CFA593"/>
+                                    </radialGradient>
+                                    <radialGradient id="bellGold" cx="30%" cy="30%" r="70%">
+                                        <stop offset="0%" stop-color="#FEF08A"/>
+                                        <stop offset="100%" stop-color="#B45309"/>
+                                    </radialGradient>
+                                </defs>
+                                <!-- 站姿地面陰影 -->
+                                <ellipse cx="112" cy="194" rx="60" ry="10" fill="#581C87" opacity="0.2"/>
+                                <!-- 四隻穩健優雅站立的蹄足 -->
+                                <rect x="76" y="156" width="13" height="32" rx="6.5" fill="#4A2545"/>
+                                <rect x="98" y="158" width="13" height="30" rx="6.5" fill="#6B3FA0"/>
+                                <rect x="134" y="158" width="13" height="30" rx="6.5" fill="#6B3FA0"/>
+                                <rect x="150" y="155" width="13" height="33" rx="6.5" fill="#4A2545"/>
+                                <!-- 優雅挺拔側身毛軀 -->
+                                <circle cx="152" cy="134" r="24" fill="url(#purpleWool)"/>
+                                <circle cx="126" cy="132" r="32" fill="url(#purpleWool)"/>
+                                <circle cx="96" cy="132" r="29" fill="url(#purpleWool)"/>
+                                <circle cx="176" cy="126" r="10" fill="url(#purpleWool)"/>
+                                <ellipse cx="122" cy="112" rx="16" ry="7" fill="#FFFFFF" opacity="0.4"/>
+                                <!-- 金色頸圈與小鈴鐺（火煉成金的優雅） -->
+                                <path d="M74 114 Q92 126 112 114" fill="none" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+                                <circle cx="93" cy="125" r="8" fill="url(#bellGold)"/>
+                                <circle cx="91" cy="122" r="2.2" fill="#FFFFFF" opacity="0.8"/>
+                                <!-- 昂首回眸的頭部 -->
+                                <path d="M62 56 C44 42, 40 72, 58 78" fill="none" stroke="#E9D5FF" stroke-width="9.5" stroke-linecap="round"/>
+                                <path d="M122 56 C140 42, 144 72, 126 78" fill="none" stroke="#E9D5FF" stroke-width="9.5" stroke-linecap="round"/>
+                                <ellipse cx="52" cy="84" rx="15" ry="8" fill="url(#purpleFace)" transform="rotate(-22 52 84)"/>
+                                <ellipse cx="132" cy="84" rx="15" ry="8" fill="url(#purpleFace)" transform="rotate(22 132 84)"/>
+                                <ellipse cx="92" cy="84" rx="34" ry="31" fill="url(#purpleFace)"/>
+                                <!-- 蓬鬆紫氣高顱頂頭毛 -->
+                                <circle cx="76" cy="54" r="14" fill="url(#purpleWool)"/>
+                                <circle cx="92" cy="48" r="17" fill="url(#purpleWool)"/>
+                                <circle cx="108" cy="54" r="14" fill="url(#purpleWool)"/>
+                                <ellipse cx="89" cy="42" rx="7" ry="3.5" fill="#FFFFFF" opacity="0.65"/>
+                                <!-- 溫和又有底氣的眼神（丁火內在美） -->
+                                <circle cx="79" cy="83" r="5" fill="#2E1065"/>
+                                <circle cx="77.5" cy="81" r="1.8" fill="#FFFFFF"/>
+                                <circle cx="105" cy="83" r="5" fill="#2E1065"/>
+                                <circle cx="103.5" cy="81" r="1.8" fill="#FFFFFF"/>
+                                <ellipse cx="69" cy="91" rx="6" ry="3.5" fill="#F472B6" opacity="0.5"/>
+                                <ellipse cx="115" cy="91" rx="6" ry="3.5" fill="#F472B6" opacity="0.5"/>
+                                <path d="M87 93 Q92 98 97 93" fill="none" stroke="#581C87" stroke-width="2.4" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <h3 class="font-serif font-bold text-xl text-ink mb-1">紫氣羊・內蘊丁火顯貴氣</h3>
+                        <p class="text-xs text-ink-muted mb-4">對應生肖：蛇、馬（或日主屬火）</p>
+                    </div>
+
+                    <div class="space-y-2.5 text-sm">
+                        <div class="block-weak p-3.5 rounded-2xl bg-plum-soft/85 border border-plum/25">
+                            <div class="text-[11px] font-bold text-plum tracking-wider mb-1">🛡️ 身弱怎麼穿（生扶補氣）</div>
+                            <div class="font-bold text-ink">紫色、紅色 ／ 綠色</div>
+                            <div class="text-xs text-ink-muted mt-0.5">同氣相助、木生火，幫你點亮自信氣場與行動力。</div>
+                        </div>
+                        <div class="block-strong p-3.5 rounded-2xl bg-amberGold-soft/85 border border-amberGold/30">
+                            <div class="text-[11px] font-bold text-amberGold tracking-wider mb-1">💎 身強怎麼穿（洩耗轉財）</div>
+                            <div class="font-bold text-ink">黃色 ／ 白色、金屬色</div>
+                            <div class="text-xs text-ink-muted mt-0.5">土洩火降溫不急躁，金為財直接把旺盛火氣轉成實財！</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- =================================================
+                     5. 屬土立體小羊（牛、龍、羊、狗）— 暖土紫蓮・安穩禪坐姿
+                ================================================== -->
+                <article class="sheep-card bg-white rounded-[2rem] p-6 border border-cinnabar/30 shadow-soft flex flex-col justify-between relative overflow-hidden md:col-span-2 lg:col-span-2">
+                    <div class="absolute -bottom-16 -right-12 w-56 h-56 rounded-full bg-amberGold-soft/90 blur-2xl pointer-events-none"></div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center h-full relative z-10">
+                        <!-- 左側立體禪坐小羊 -->
+                        <div class="lg:col-span-5 flex flex-col items-center">
+                            <div class="w-full flex items-center justify-between mb-2">
+                                <span class="px-3 py-1 rounded-full bg-cinnabar-soft text-cinnabar font-bold text-xs tracking-wider">五行屬土｜牛、龍、羊、狗</span>
+                                <span class="text-xs font-medium text-ink-muted">姿態：蓮座安穩禪坐</span>
+                            </div>
+
+                            <!-- 3D 立體小羊 SVG #5：大地暖棕＋紫蓮座禪坐小羊 -->
+                            <div class="h-52 flex items-center justify-center relative">
+                                <div class="w-44 h-44 rounded-full bg-gradient-to-b from-amber-50 to-purple-100/50 absolute"></div>
+                                <svg class="w-48 h-48 sheep-sway relative z-10 drop-shadow-[0_14px_18px_rgba(120,53,15,0.22)]" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="屬土大地金棕與紫蓮座禪坐立體小羊">
+                                    <defs>
+                                        <radialGradient id="earthWool" cx="35%" cy="28%" r="72%">
+                                            <stop offset="0%" stop-color="#FEF3C7"/>
+                                            <stop offset="55%" stop-color="#D99B52"/>
+                                            <stop offset="100%" stop-color="#78350F"/>
+                                        </radialGradient>
+                                        <radialGradient id="earthFace" cx="40%" cy="32%" r="68%">
+                                            <stop offset="0%" stop-color="#FFF7ED"/>
+                                            <stop offset="72%" stop-color="#F2D4B7"/>
+                                            <stop offset="100%" stop-color="#C6956B"/>
+                                        </radialGradient>
+                                        <linearGradient id="purpleCushion" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#C084FC"/>
+                                            <stop offset="55%" stop-color="#7E22CE"/>
+                                            <stop offset="100%" stop-color="#4C1D95"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- 地面柔影 -->
+                                    <ellipse cx="110" cy="198" rx="68" ry="10" fill="#4C1D95" opacity="0.22"/>
+                                    <!-- 紫色立體禪坐蒲團（火生土意象） -->
+                                    <ellipse cx="110" cy="182" rx="62" ry="18" fill="url(#purpleCushion)"/>
+                                    <ellipse cx="110" cy="176" rx="52" ry="11" fill="#D8B4FE" opacity="0.35"/>
+                                    <!-- 盤坐安穩的身體 -->
+                                    <circle cx="80" cy="146" r="24" fill="url(#earthWool)"/>
+                                    <circle cx="140" cy="146" r="24" fill="url(#earthWool)"/>
+                                    <circle cx="110" cy="140" r="36" fill="url(#earthWool)"/>
+                                    <ellipse cx="98" cy="120" rx="14" ry="7" fill="#FFFFFF" opacity="0.35"/>
+                                    <!-- 盤起的雙後腳 -->
+                                    <ellipse cx="82" cy="172" rx="18" ry="9.5" fill="#5C3216" transform="rotate(14 82 172)"/>
+                                    <ellipse cx="138" cy="172" rx="18" ry="9.5" fill="#5C3216" transform="rotate(-14 138 172)"/>
+                                    <!-- 雙前蹄輕輕合抱於胸前（禪定祥和姿） -->
+                                    <ellipse cx="98" cy="154" rx="11" ry="8" fill="#6E3C1B" transform="rotate(24 98 154)"/>
+                                    <ellipse cx="122" cy="154" rx="11" ry="8" fill="#6E3C1B" transform="rotate(-24 122 154)"/>
+                                    <!-- 溫潤頭像與角 -->
+                                    <path d="M74 62 C52 52, 48 82, 68 88" fill="none" stroke="#FDE68A" stroke-width="10" stroke-linecap="round"/>
+                                    <path d="M146 62 C168 52, 172 82, 152 88" fill="none" stroke="#FDE68A" stroke-width="10" stroke-linecap="round"/>
+                                    <ellipse cx="64" cy="92" rx="15" ry="8.5" fill="url(#earthFace)" transform="rotate(-25 64 92)"/>
+                                    <ellipse cx="156" cy="92" rx="15" ry="8.5" fill="url(#earthFace)" transform="rotate(25 156 92)"/>
+                                    <ellipse cx="110" cy="90" rx="36" ry="32" fill="url(#earthFace)"/>
+                                    <!-- 蓬鬆大地捲毛 -->
+                                    <circle cx="92" cy="60" r="15" fill="url(#earthWool)"/>
+                                    <circle cx="110" cy="54" r="18" fill="url(#earthWool)"/>
+                                    <circle cx="128" cy="60" r="15" fill="url(#earthWool)"/>
+                                    <ellipse cx="106" cy="48" rx="8" ry="4" fill="#FFFFFF" opacity="0.5"/>
+                                    <!-- 安靜祥和的彎月笑眼（「祥」的化身） -->
+                                    <path d="M88 90 Q95 83 102 90" fill="none" stroke="#451A03" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M118 90 Q125 83 132 90" fill="none" stroke="#451A03" stroke-width="3" stroke-linecap="round"/>
+                                    <ellipse cx="83" cy="98" rx="6.5" ry="3.8" fill="#F87171" opacity="0.5"/>
+                                    <ellipse cx="137" cy="98" rx="6.5" ry="3.8" fill="#F87171" opacity="0.5"/>
+                                    <path d="M104 100 Q110 105 116 100" fill="none" stroke="#5C3216" stroke-width="2.5" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- 右側詳細說明 -->
+                        <div class="lg:col-span-7 flex flex-col justify-between h-full">
+                            <div class="mb-4">
+                                <h3 class="font-serif font-bold text-2xl text-ink mb-1.5">厚土祥羊・大地沉穩能載財</h3>
+                                <p class="text-xs sm:text-sm text-ink-muted leading-relaxed">
+                                    對應生肖：<strong class="text-ink">牛、龍、羊、狗</strong>（或日主屬土）。2027 丁未年本身就是火土年，屬土的朋友氣場感受最直接——身弱者借紫紅提氣、身強者務必穿金白與藍色把悶住的土氣疏通出來！
+                                </p>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                                <div class="block-weak p-4 rounded-2xl bg-plum-soft/85 border border-plum/25">
+                                    <div class="text-[11px] font-bold text-plum tracking-wider mb-1">🛡️ 身弱怎麼穿（生扶補氣）</div>
+                                    <div class="font-bold text-ink text-base">紫色、紅色</div>
+                                    <div class="text-xs text-ink-muted mt-1 leading-relaxed">火生土，為自己點燃暖意與貴人運，站穩腳跟。</div>
+                                </div>
+                                <div class="block-strong p-4 rounded-2xl bg-slate-100/90 border border-indigoCalm/25">
+                                    <div class="text-[11px] font-bold text-indigoCalm tracking-wider mb-1">💎 身強怎麼穿（洩耗轉財）</div>
+                                    <div class="font-bold text-ink text-base">白色、金屬色 ／ 藍色</div>
+                                    <div class="text-xs text-ink-muted mt-1 leading-relaxed">金洩土疏通悶氣、水為財，讓累積的實力化為流暢財流。</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         第四章：2027 丁未年開運色速查表（互動生肖快速定位＋可截圖保存）
+    ========================================================== -->
+    <section id="quick-table" class="py-16 sm:py-24 bg-ivory-deep/65 border-y border-amberGold/20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amberGold-soft border border-amberGold/35 text-amberGold font-semibold text-xs sm:text-sm tracking-widest mb-3">PART 03｜建議截圖收藏</span>
+                <h2 class="font-serif font-bold text-2xl sm:text-4xl text-ink mb-3">2027 丁未年開運色速查表</h2>
+                <p class="text-ink-muted text-sm sm:text-base max-w-2xl mx-auto">點選你的生肖或五行，系統會立即高亮你的專屬開運色，還能一鍵複製存進手機備忘錄！</p>
+            </div>
+
+            <!-- 互動生肖快選列 -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 border border-amberGold/35 shadow-sm mb-6">
+                <div class="text-xs font-bold text-ink-muted tracking-wider mb-3 text-center sm:text-left">點選生肖快速高亮查詢：</div>
+                <div class="flex flex-wrap justify-center sm:justify-start gap-2" id="zodiacButtons">
+                    <button type="button" onclick="highlightElement('all')" data-el="all" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-plum-dark text-white transition-all">顯示全部</button>
+                    <button type="button" onclick="highlightElement('metal', '猴')" data-el="metal" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐵 猴</button>
+                    <button type="button" onclick="highlightElement('metal', '雞')" data-el="metal" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐔 雞</button>
+                    <button type="button" onclick="highlightElement('water', '鼠')" data-el="water" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐭 鼠</button>
+                    <button type="button" onclick="highlightElement('water', '豬')" data-el="water" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐷 豬</button>
+                    <button type="button" onclick="highlightElement('wood', '虎')" data-el="wood" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐯 虎</button>
+                    <button type="button" onclick="highlightElement('wood', '兔')" data-el="wood" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐰 兔</button>
+                    <button type="button" onclick="highlightElement('fire', '蛇')" data-el="fire" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐍 蛇</button>
+                    <button type="button" onclick="highlightElement('fire', '馬')" data-el="fire" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐴 馬</button>
+                    <button type="button" onclick="highlightElement('earth', '牛')" data-el="earth" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐮 牛</button>
+                    <button type="button" onclick="highlightElement('earth', '龍')" data-el="earth" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐲 龍</button>
+                    <button type="button" onclick="highlightElement('earth', '羊')" data-el="earth" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐑 羊</button>
+                    <button type="button" onclick="highlightElement('earth', '狗')" data-el="earth" class="z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all">🐶 狗</button>
+                </div>
+
+                <!-- 選中生肖後的專屬結果小條 -->
+                <div id="selectedZodiacBanner" class="hidden mt-4 p-4 rounded-2xl bg-plum-soft/80 border border-plum/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 animate-fade-slide">
+                    <div id="selectedZodiacText" class="text-sm text-ink leading-relaxed"></div>
+                    <button type="button" onclick="copySelectedTip()"
+                        class="shrink-0 px-4 py-2 rounded-xl bg-plum-dark text-white text-xs font-semibold hover:bg-plum transition-colors">
+                        一鍵複製我的開運色
+                    </button>
+                </div>
+            </div>
+
+            <!-- 速查表本體（桌機表格＋手機自適應卡片感） -->
+            <div class="bg-white rounded-3xl border border-amberGold/40 shadow-soft overflow-hidden mb-10">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[600px]">
+                        <thead>
+                            <tr class="bg-gradient-to-r from-plum-dark via-plum to-cinnabar-dark text-white text-xs sm:text-sm">
+                                <th class="py-4 px-5 font-serif font-bold tracking-wider">日主五行（或生肖屬性）</th>
+                                <th class="py-4 px-5 font-serif font-bold tracking-wider">身弱怎麼穿（生扶補氣）</th>
+                                <th class="py-4 px-5 font-serif font-bold tracking-wider">身強怎麼穿（洩耗轉財）</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-amberGold/20 text-sm">
+                            <tr data-row="metal" class="table-row-item transition-colors hover:bg-amberGold-soft/40">
+                                <td class="py-4 px-5 font-bold text-ink">
+                                    <span class="inline-flex items-center gap-2">
+                                        <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                                        屬金（猴、雞）
+                                    </span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-amberGold">黃色、大地色</span>
+                                    <span class="text-xs text-ink-muted block sm:inline sm:ml-1">（土生金）</span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-indigoCalm">藍色、黑色</span>（水洩秀）／ <span class="font-semibold text-emerald-700">綠色</span>
+                                </td>
+                            </tr>
+                            <tr data-row="water" class="table-row-item transition-colors hover:bg-slate-100/70">
+                                <td class="py-4 px-5 font-bold text-ink">
+                                    <span class="inline-flex items-center gap-2">
+                                        <span class="w-3 h-3 rounded-full bg-slate-300 border border-slate-400"></span>
+                                        屬水（鼠、豬）
+                                    </span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-slate-700">白色、金屬色</span>
+                                    <span class="text-xs text-ink-muted block sm:inline sm:ml-1">（金生水）</span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-plum">紫色、紅色</span>（火為財）／ <span class="font-semibold text-emerald-700">綠色</span>
+                                </td>
+                            </tr>
+                            <tr data-row="wood" class="table-row-item transition-colors hover:bg-indigoCalm-soft/50">
+                                <td class="py-4 px-5 font-bold text-ink">
+                                    <span class="inline-flex items-center gap-2">
+                                        <span class="w-3 h-3 rounded-full bg-blue-600"></span>
+                                        屬木（虎、兔）
+                                    </span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-indigoCalm">藍色、黑色</span>
+                                    <span class="text-xs text-ink-muted block sm:inline sm:ml-1">（水生木）</span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-plum">紫色、紅色</span>（火洩秀）／ <span class="font-semibold text-amberGold">黃色</span>（土為財）
+                                </td>
+                            </tr>
+                            <tr data-row="fire" class="table-row-item transition-colors hover:bg-plum-soft/50">
+                                <td class="py-4 px-5 font-bold text-ink">
+                                    <span class="inline-flex items-center gap-2">
+                                        <span class="w-3 h-3 rounded-full bg-purple-600"></span>
+                                        屬火（蛇、馬）
+                                    </span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-plum">紫色、紅色</span>（同氣相助）／ <span class="font-semibold text-emerald-700">綠色</span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-amberGold">黃色</span>（土洩火）／ <span class="font-semibold text-slate-700">白色、金屬色</span>（金為財）
+                                </td>
+                            </tr>
+                            <tr data-row="earth" class="table-row-item transition-colors hover:bg-cinnabar-soft/45">
+                                <td class="py-4 px-5 font-bold text-ink">
+                                    <span class="inline-flex items-center gap-2">
+                                        <span class="w-3 h-3 rounded-full bg-amber-700"></span>
+                                        屬土（牛、龍、羊、狗）
+                                    </span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-plum">紫色、紅色</span>
+                                    <span class="text-xs text-ink-muted block sm:inline sm:ml-1">（火生土）</span>
+                                </td>
+                                <td class="py-4 px-5 text-ink">
+                                    <span class="font-semibold text-slate-700">白色、金屬色</span>（金洩土）／ <span class="font-semibold text-indigoCalm">藍色</span>（水為財）
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 降叁 LINE@ 導流卡片 2（速查表下方：羊年轉運想知道怎麼更好…） -->
+            <div class="p-6 sm:p-7 rounded-3xl bg-gradient-to-r from-plum-dark via-[#582E8A] to-cinnabar-dark text-white shadow-soft-lg flex flex-col md:flex-row items-center justify-between gap-5">
+                <div class="text-center md:text-left">
+                    <span class="inline-block px-3 py-0.5 rounded-full bg-white/15 text-amberGold-light text-xs font-semibold tracking-wider mb-2">降叁・2027 羊年開運私房攻略</span>
+                    <h3 class="font-serif font-bold text-xl sm:text-2xl mb-1.5">羊年轉運想知道怎麼更好？</h3>
+                    <p class="text-sm text-white/90 leading-relaxed max-w-2xl">
+                        穿搭調頻只是第一步！想知道自己 2027 丁未年有沒有沖犯太歲、正財與偏財機會藏在哪個月，以及有哪些專屬補運科儀能幫你放大貴人與守財磁場？馬上私訊降叁 LINE@，讓 2027 成為你的翻身豐收年！
+                    </p>
+                </div>
+                <a href="https://line.me/ti/p/~@995zkady#~" target="_blank" rel="noopener noreferrer"
+                    class="w-full md:w-auto shrink-0 px-6 py-3.5 rounded-2xl bg-line text-white font-bold text-sm sm:text-base hover:bg-line-dark transition-all shadow-soft flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 5.82 2 10.53c0 2.94 1.75 5.53 4.44 7.05-.19.72-.7 2.59-.8 2.98-.13.5.18.49.38.36.16-.1 2.49-1.69 3.5-2.38.79.11 1.62.17 2.48.17 5.52 0 10-3.82 10-8.53S17.52 2 12 2z"/>
+                    </svg>
+                    <span>點此加入降叁 LINE@ →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         第五章：比顏色更重要的三個字 — 美・善・祥
+    ========================================================== -->
+    <section id="three-words" class="py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-plum-soft border border-plum/25 text-plum-dark font-semibold text-xs sm:text-sm tracking-widest mb-3">PART 04｜2027 真正的轉運心法</span>
+                <h2 class="font-serif font-bold text-2xl sm:text-4xl text-ink mb-4">比開運色更重要的三個字：美、善、祥</h2>
+                <p class="text-ink-muted max-w-2xl mx-auto text-sm sm:text-base">穿搭只是外在調頻，2027 丁未年真正決定你運氣好不好的，其實是你內在養出來的這三股氣場。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 美 -->
+                <div class="bg-white rounded-3xl p-7 border border-plum/25 shadow-soft relative overflow-hidden group hover:-translate-y-1 transition-transform">
+                    <div class="w-14 h-14 rounded-2xl bg-plum-soft text-plum-dark font-serif font-black text-3xl flex items-center justify-center mb-5 shadow-inner">美</div>
+                    <div class="text-xs font-bold text-plum tracking-widest mb-1">丁火代表內在美</div>
+                    <h3 class="font-serif font-bold text-xl text-ink mb-3">外表溫和，內心有標準</h3>
+                    <p class="text-sm text-ink-muted leading-relaxed">
+                        把自己的審美、談吐與生活狀態養好，不是盲目追求奢華，而是外表溫潤得體、內心有底氣與原則。當你整個人散發安定質感，好運自然會向你靠攏。
+                    </p>
+                </div>
+
+                <!-- 善 -->
+                <div class="bg-white rounded-3xl p-7 border border-cinnabar/25 shadow-soft relative overflow-hidden group hover:-translate-y-1 transition-transform">
+                    <div class="w-14 h-14 rounded-2xl bg-cinnabar-soft text-cinnabar font-serif font-black text-3xl flex items-center justify-center mb-5 shadow-inner">善</div>
+                    <div class="text-xs font-bold text-cinnabar tracking-widest mb-1">厚道聚福・人脈生貴</div>
+                    <h3 class="font-serif font-bold text-xl text-ink mb-3">家和守財，善待身邊人</h3>
+                    <p class="text-sm text-ink-muted leading-relaxed">
+                        對家人厚道包容，家和氣順才守得住財庫；真誠善待身邊的夥伴與客戶，你平日累積的人脈，到了關鍵時刻才會轉化為拉你一把的貴人。
+                    </p>
+                </div>
+
+                <!-- 祥 -->
+                <div class="bg-white rounded-3xl p-7 border border-amberGold/35 shadow-soft relative overflow-hidden group hover:-translate-y-1 transition-transform">
+                    <div class="w-14 h-14 rounded-2xl bg-amberGold-soft text-amberGold font-serif font-black text-3xl flex items-center justify-center mb-5 shadow-inner">祥</div>
+                    <div class="text-xs font-bold text-amberGold tracking-widest mb-1">未土沉穩・避禍保身</div>
+                    <h3 class="font-serif font-bold text-xl text-ink mb-3">心靜不貪，避開爛局詐騙</h3>
+                    <p class="text-sm text-ink-muted leading-relaxed">
+                        大環境越浮躁，你越要像大地一樣安靜沉穩。心不貪快、不急躁，就能自然識破並避開一堆爛局跟詐騙，身心安穩，身體也才不會出狀況。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         結尾區：《易經》收斂智慧 ＋ 降叁 LINE@ 強力轉運入口
+    ========================================================== -->
+    <section class="py-16 sm:py-24 bg-gradient-to-b from-ivory-deep/70 to-ivory border-t border-amberGold/25">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-white border border-amberGold/40 text-amberGold font-semibold text-xs tracking-widest mb-4">《易經》轉運結語</span>
+            <h2 class="font-serif font-black text-2xl sm:text-4xl text-ink mb-4">
+                「君子藏器於身，待時而動。」
+            </h2>
+            <p class="max-w-2xl mx-auto text-sm sm:text-base text-ink-muted leading-relaxed mb-8">
+                好運從來不是向外盲目求來的。在 2027 丁未羊年，先穿對屬於自己的平衡色、把生活整理好、把家裡顧好，時機一到，一切好事自然水到渠成。
+            </p>
+
+            <!-- 終極 LINE@ 卡片（羊年轉運想知道怎麼更好…） -->
+            <div class="max-w-2xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border-2 border-amberGold/40 shadow-soft-lg mb-6">
+                <div class="font-serif font-bold text-xl sm:text-2xl text-plum-dark mb-2">
+                    羊年轉運想知道怎麼更好？
+                </div>
+                <p class="text-sm sm:text-base text-ink-muted leading-relaxed mb-6">
+                    想知道自己的日主五行是身強還是身弱？或是想提早掌握 2027 丁未羊年的事業契機、財庫補強與流年科儀建議，歡迎立刻加入<strong class="text-ink">降叁官方 LINE@</strong>，讓我們陪你穩穩接住屬於你的好運時機！
+                </p>
+                <a href="https://line.me/ti/p/~@995zkady#~" target="_blank" rel="noopener noreferrer"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-line text-white font-bold text-base hover:bg-line-dark transition-all shadow-soft hover:scale-[1.02]">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 5.82 2 10.53c0 2.94 1.75 5.53 4.44 7.05-.19.72-.7 2.59-.8 2.98-.13.5.18.49.38.36.16-.1 2.49-1.69 3.5-2.38.79.11 1.62.17 2.48.17 5.52 0 10-3.82 10-8.53S17.52 2 12 2z"/>
+                    </svg>
+                    <span>加入降叁 LINE@・開啟 2027 好運佈局</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="py-8 border-t border-amberGold/20 bg-ivory text-center text-xs text-ink-muted">
+        <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+            <div>© 降叁｜2027 丁未羊年開運色指南・五行平衡與民俗文化分享</div>
+            <div>美・善・祥｜藏器於身，待時而動</div>
+        </div>
+    </footer>
+
+    <!-- 右下角懸浮 LINE@ 轉運小按鈕 -->
+    <a href="https://line.me/ti/p/~@995zkady#~" target="_blank" rel="noopener noreferrer" aria-label="加入降叁官方 LINE@"
+        class="fixed bottom-5 right-4 sm:right-6 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-line text-white text-xs sm:text-sm font-bold shadow-soft-lg hover:bg-line-dark hover:scale-105 transition-all">
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 5.82 2 10.53c0 2.94 1.75 5.53 4.44 7.05-.19.72-.7 2.59-.8 2.98-.13.5.18.49.38.36.16-.1 2.49-1.69 3.5-2.38.79.11 1.62.17 2.48.17 5.52 0 10-3.82 10-8.53S17.52 2 12 2z"/>
+        </svg>
+        <span>降叁 LINE@</span>
+    </a>
+
+    <!-- 柔和提示訊息框（取代 alert） -->
+    <div id="toastBox" class="fixed bottom-20 sm:bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-3">
+        <div class="px-5 py-3 rounded-2xl bg-ink text-ivory text-sm font-medium shadow-soft-lg border border-amberGold/40 flex items-center gap-2.5 whitespace-nowrap">
+            <span class="w-2 h-2 rounded-full bg-amberGold-light"></span>
+            <span id="toastMessage">已完成操作</span>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         互動邏輯腳本
+    ========================================================== -->
+    <script>
+        /**
+         * 1. 手機選單切換
+         */
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const openIcon = document.getElementById('menuIconOpen');
+            const closeIcon = document.getElementById('menuIconClose');
+            if (!menu || !openIcon || !closeIcon) return;
+
+            const isHidden = menu.classList.contains('hidden');
+            menu.classList.toggle('hidden', !isHidden);
+            openIcon.classList.toggle('hidden', isHidden);
+            closeIcon.classList.toggle('hidden', !isHidden);
+        }
+
+        /**
+         * 2. 五行立體小羊檢視模式切換（全部對照 / 只看身弱 / 只看身強）
+         */
+        function setSheepViewMode(mode) {
+            const weakBlocks = document.querySelectorAll('.block-weak');
+            const strongBlocks = document.querySelectorAll('.block-strong');
+            const btns = {
+                both: document.getElementById('modeBoth'),
+                weak: document.getElementById('modeWeak'),
+                strong: document.getElementById('modeStrong')
+            };
+
+            Object.keys(btns).forEach(key => {
+                const btn = btns[key];
+                if (!btn) return;
+                if (key === mode) {
+                    btn.className = 'px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-plum-dark text-white shadow-sm';
+                } else {
+                    btn.className = 'px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-ink-muted hover:text-ink';
+                }
+            });
+
+            weakBlocks.forEach(el => {
+                el.classList.toggle('hidden', mode === 'strong');
+            });
+            strongBlocks.forEach(el => {
+                el.classList.toggle('hidden', mode === 'weak');
+            });
+        }
+
+        /**
+         * 3. 速查表生肖快速定位與一鍵複製
+         */
+        const elementTips = {
+            metal: {
+                name: '屬金（猴、雞）',
+                weak: '黃色、大地色（土生金）',
+                strong: '藍色、黑色（水洩秀）／綠色'
+            },
+            water: {
+                name: '屬水（鼠、豬）',
+                weak: '白色、金屬色（金生水）',
+                strong: '紫色、紅色（火為財）／綠色'
+            },
+            wood: {
+                name: '屬木（虎、兔）',
+                weak: '藍色、黑色（水生木）',
+                strong: '紫色、紅色（火洩秀）／黃色（土為財）'
+            },
+            fire: {
+                name: '屬火（蛇、馬）',
+                weak: '紫色、紅色（同氣相助）／綠色',
+                strong: '黃色（土洩火）／白色、金屬色（金為財）'
+            },
+            earth: {
+                name: '屬土（牛、龍、羊、狗）',
+                weak: '紫色、紅色（火生土）',
+                strong: '白色、金屬色（金洩土）／藍色（水為財）'
+            }
+        };
+
+        let currentCopyText = '';
+
+        function highlightElement(elKey, zodiacLabel) {
+            // 重設所有按鈕樣式
+            document.querySelectorAll('.z-btn').forEach(btn => {
+                const isAll = btn.getAttribute('data-el') === 'all';
+                if (elKey === 'all' && isAll) {
+                    btn.className = 'z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-plum-dark text-white transition-all';
+                } else if (zodiacLabel && btn.textContent.includes(zodiacLabel)) {
+                    btn.className = 'z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-plum-dark text-white shadow-sm transition-all';
+                } else {
+                    btn.className = 'z-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-ivory border border-amberGold/30 text-ink hover:border-plum transition-all';
+                }
+            });
+
+            // 表格列高亮或恢復
+            document.querySelectorAll('.table-row-item').forEach(row => {
+                const rowKey = row.getAttribute('data-row');
+                if (elKey === 'all') {
+                    row.classList.remove('opacity-35', 'bg-plum-soft/60', 'ring-2', 'ring-inset', 'ring-plum/40');
+                } else if (rowKey === elKey) {
+                    row.classList.remove('opacity-35');
+                    row.classList.add('bg-plum-soft/60', 'ring-2', 'ring-inset', 'ring-plum/40');
+                } else {
+                    row.classList.remove('bg-plum-soft/60', 'ring-2', 'ring-inset', 'ring-plum/40');
+                    row.classList.add('opacity-35');
+                }
+            });
+
+            const banner = document.getElementById('selectedZodiacBanner');
+            const textEl = document.getElementById('selectedZodiacText');
+            if (!banner || !textEl) return;
+
+            if (elKey === 'all' || !elementTips[elKey]) {
+                banner.classList.add('hidden');
+                currentCopyText = '';
+                return;
+            }
+
+            const info = elementTips[elKey];
+            const prefix = zodiacLabel ? `生肖「${zodiacLabel}」屬於 ` : '';
+            textEl.innerHTML = `<strong class="text-plum-dark">${prefix}${info.name}：</strong><br class="sm:hidden"> 身弱穿 <strong>${info.weak}</strong> ｜ 身強穿 <strong>${info.strong}</strong>`;
+            currentCopyText = `【降叁｜2027 丁未羊年開運色】${prefix}${info.name}\n🛡️ 身弱補氣：${info.weak}\n💎 身強轉財：${info.strong}\n✨ 加分心法：午未六合可搭馬元素飾品，守住「美、善、祥」三字！`;
+            banner.classList.remove('hidden');
+        }
+
+        function copySelectedTip() {
+            if (!currentCopyText) return;
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = currentCopyText;
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast('已複製你的 2027 專屬開運色！');
+            } catch (err) {
+                console.error('複製失敗：', err);
+                showToast('請長按表格內容手動保存');
+            }
+        }
+
+        /**
+         * 4. 柔和浮動提示框（取代 alert）
+         */
+        let toastTimer = null;
+        function showToast(message) {
+            const box = document.getElementById('toastBox');
+            const msgEl = document.getElementById('toastMessage');
+            if (!box || !msgEl) return;
+
+            msgEl.textContent = message;
+            box.classList.remove('opacity-0', 'translate-y-3');
+            box.classList.add('opacity-100', 'translate-y-0');
+
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                box.classList.remove('opacity-100', 'translate-y-0');
+                box.classList.add('opacity-0', 'translate-y-3');
+            }, 2600);
+        }
+    </script>
+</body>
+</html>
